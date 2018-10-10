@@ -19,8 +19,8 @@ To combat this kind of issues the new approach has been developed and documented
             composer config minimum-stability dev
     * Local package sources are configured, to let Composer know where to find the modules. Following two commands will configure the code, cloned with git in step 2, to be treated as a package and symlinked to the `vendor` directory:
     
-            composer config repositories.meta path ./axp-connector
-            composer config repositories.modules path ./axp-connector/*/*
+            composer config repositories.meta path ./*
+            composer config repositories.modules path ./*/*
     * `axp-connector` package is installed as a set of Magento modules:
 
             composer require adobe/axp-connector
