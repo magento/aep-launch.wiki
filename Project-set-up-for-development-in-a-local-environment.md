@@ -6,7 +6,7 @@ To combat this kind of issues the new approach has been developed and documented
 ⚠️ Document describes set-up only for development purposes.
 
 ## Composer based installation flow
-1. Magento `2.3-beta` (at the time of writing) project is created with composer. [[Guide]](https://devdocs.magento.com/guides/v2.3/release-notes/2.3.0-install.html)
+1. Magento project is created with composer. [[Guide]](https://devdocs.magento.com/guides/v2.3/release-notes/2.3.0-install.html)
 
 ## Git based installation flow
 1. [Magento git repository](https://github.com/magento/magento2) is cloned and `2.3-develop` branch is checked out. 
