@@ -11,8 +11,8 @@ To combat this kind of issues the new approach has been developed and documented
 ## Git based installation flow
 1. [Magento git repository](https://github.com/magento/magento2) is cloned and `2.3-develop` branch is checked out. 
 
-## Installing axp-connector on top
-2. [`axp-connector`](git@github.com:magento/axp-connector.git) repository is git cloned into the root of the installation.
+## Installing aep-launch on top
+2. [`aep-launch`](git@github.com:magento/aep-launch.git) repository is git cloned into the root of the installation.
 3. Composer setting for the project are updated to allow a better development workflow:
     * `minimum-stability` for packages is updated to `dev` value. This allows to install unfinished modules: 
     
@@ -21,9 +21,9 @@ To combat this kind of issues the new approach has been developed and documented
     
             composer config repositories.meta path "./*"
             composer config repositories.modules path "./*/*"
-    * `axp-connector` package is installed as a set of Magento modules:
+    * `aep-launch` package is installed as a set of Magento modules:
 
-            composer require adobe/axp-connector
+            composer require adobe/aep-launch
 
-✅ At this point, all of the `axp-connector` modules are symlinked to `vendor` directory, which allows both: running Magento installation with additional modules and development using the git workflow.
+✅ At this point, all of the `aep-launch` modules are symlinked to `vendor` directory, which allows both: running Magento installation with additional modules and development using the git workflow.
 
