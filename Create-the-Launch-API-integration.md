@@ -11,34 +11,34 @@ Integrating with Launch API provides API access to the Adobe Experience Platform
 
 3.	From the drop-down menu, select your organization to add the integration and verify your role as System Administrator. This role is required to continue.
 
-  ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/io-user.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/io-user.png)
 
 4.	Click **New Integration**.
 
 5.	Select **Access an API**, then click **Continue**. This enables REST API access in this integration.
 
-  ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration1.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration1.png)
 
 6.	Select the **Experience Platform Launch API service**, then click **Continue**.
 
-  ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration2.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration2.png)
 
 7.	For the new integration, enter a **Name** and **Description**.
 Use a descriptive name. Over time, you may have multiple integrations.
 
-  ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration3.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration3.png)
 
 8.	In the **Public keys certificate**s, drag and drop or click **Select a File** to add the public `.crt` file. For this example, you add the `reactor_public.crt` file. The file is displayed in a list.
 
-  ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration4.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration4.png)
 
 9.	Select **Admin** as the role.
 
-  ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration5.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration5.png)
 
 10.	Select the proper **Product Profile**.
 
-  ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration6.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration6.png)
 
 11.	Click **Create Integration**.
 
@@ -46,7 +46,7 @@ Use a descriptive name. Over time, you may have multiple integrations.
 
 Click **Continue to integrations details** and continue to the next section.
 
-  ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration-success.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration-success.png)
 
 ## Collect data and configure JWT for Magento integration
 
@@ -60,26 +60,26 @@ These instructions use the private key created previously. This token is require
 
 2.	(Optional) In the Overview tab, copy the following information and save it to a text file. Make note of the values.
 
-  * Organization ID
-  * API Key (Client ID)
-  * Client secret (**Click Retrieve Client Secret** to see the value.)
+    * Organization ID
+    * API Key (Client ID)
+    * Client secret (**Click Retrieve Client Secret** to see the value.)
 
-  ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/overview.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/overview.png)
 
 3.	Click the **JWT** tab.
 
 4.	In a file browser, open the private key file created previously in a text editor. Copy the entire contents of the file, including the Begin and End private key messages.
 
-  ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/private-key.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/private-key.png)
 
 5.	Paste the copied key in **Paste private key**.
 
-  ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration7.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration7.png)
 
 6.	Click **Generate JWT**.
 
 7.	Scroll down the page to find the generated JWT. Copy the JWT and paste it in the text file. Make note of the value.
 
-  **Important**: Do not close the page or click on another tab. We recommend keeping this page open or copy and pasting the content to a text editor to use when you create the Launch property.
+    **Important**: Do not close the page or click on another tab. We recommend keeping this page open or copy and pasting the content to a text editor to use when you create the Launch property.
 
-  ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration8.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration8.png)

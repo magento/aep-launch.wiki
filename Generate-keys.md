@@ -22,13 +22,13 @@ These instructions provide commands for Mac OS.
 
 2.	[Openssl](https://www.openssl.org/) requests specific information to incorporate into the keys. Enter the following:
 
-  *	**Country Name**: This is a two-letter country code. For example: US
-  *	**State or Province Name**: For example: California
-  *	**Locality Name**: This might be the city. For example: Santa Monica
-  *	**Organization Name**: Typically the company. For example: Grunions Incorporated
-  *	**Organizational Unit Name**: Typically the section or department. For example: Engineering
-  *	**Common Name**: Typically the server FQDN or your name. For example: Jane Doe
-  *	**Email Address**:  For example:  `jane.doe@grunions.co`m
+    *	**Country Name**: This is a two-letter country code. For example: US
+    *	**State or Province Name**: For example: California
+    *	**Locality Name**: This might be the city. For example: Santa Monica
+    *	**Organization Name**: Typically the company. For example: Grunions Incorporated
+    *	**Organizational Unit Name**: Typically the section or department. For example: Engineering
+    *	**Common Name**: Typically the server FQDN or your name. For example: Jane Doe
+    *	**Email Address**:  For example:  `jane.doe@grunions.co`m
 
 3.	After you input your information, open the current keys directory. You should see your `.key` and `.crt` files, with the name you used in the openssl command above.
 
@@ -48,18 +48,18 @@ These instructions provides commands for Windows using an Openssl client.
 
 4.	[Openssl](https://www.openssl.org/) requests specific information to incorporate into the keys. Enter the following:
 
-  *	**Country Name**: This is a two-letter country code. For example: US
-  *	**State or Province Name**: For example: California
-  *	**Locality Name**: This might be the city. For example: Santa Monica
-  *	**Organization Name**: Typically the company. For example: Grunions Incorporated
-  *	**Organizational Unit Name**: Typically the section or department. For example: Engineering
-  *	**Common Name**: Typically the server FQDN or your name. For example: Jane Doe
-  *	**Email Address**:  For example:  `jane.doe@grunions.com`
+    *	**Country Name**: This is a two-letter country code. For example: US
+    *	**State or Province Name**: For example: California
+    *	**Locality Name**: This might be the city. For example: Santa Monica
+    *	**Organization Name**: Typically the company. For example: Grunions Incorporated
+    *	**Organizational Unit Name**: Typically the section or department. For example: Engineering
+    *	**Common Name**: Typically the server FQDN or your name. For example: Jane Doe
+    *	**Email Address**:  For example:  `jane.doe@grunions.com`
 
-  ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/windows.png)
-  :----:
-  *Key generation on Windows*
+    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/windows.png)
+    :----:
+    *Key generation on Windows*
 
-  Keep track of where the public/private keys are. These will be used in subsequent steps.
+    Keep track of where the public/private keys are. These will be used in subsequent steps.
 
 5.	Navigate to the openssel folder you copied to `C:\libs`. You should see your `.key` and `.crt` files, with the name you used in the openssl command above.
