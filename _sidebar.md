@@ -1,6 +1,6 @@
 ### Project Overview
 * [Home](https://github.com/magento/aep-launch/wiki)
-* [Project setup for development in a local environment](https://github.com/magento/aep-launch/wiki/Project-set-up-in-a-local-environment)
+* [Project setup for development in a local environment](https://github.com/magento/aep-launch/wiki/Project-set-up-for-development-in-a-local-environment)
 ***
 ### Setting up the Adobe Experience Platform Magento Extension
 * [Prepare for integration](https://github.com/magento/aep-launch/wiki/Prepare-for-integration)
