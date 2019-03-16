@@ -9,7 +9,7 @@ Before you begin, please ensure you have met the following requirements:
 * Adobe I/O account
 * Access to Adobe Experience Platform Launch APIs
 * Access to either Adobe Analytics or Adobe Target
-* Magento version 2.0 or later installed
+* Magento version 2.3 or later installed
 
 Required Admin Access: Only Experience Cloud Organization Administrators can create integrations in Adobe I/O for this purpose. This is different than being an Admin in a particular product, like Analytics. If you create an integration and you see the Launch product button grayed out, please confirm with your support team that you are and Administrator for your Experience Cloud Organization or contact the Administrator in your company.
 Membership Required: To contribute, you must become an Exchange community member. For more information see [Company Setup](https://developer.adobelaunch.com/extensions/submissions/company-setup/) and the [Exchange Partner Program](https://partners.adobe.com/exchangeprogram/experiencecloud/prereg.html).
