@@ -57,7 +57,7 @@ With the API integration configured, provision the Launch property. You must hav
 
 To view your environments and complete additional steps, click the link in the success message. Adobe Launch opens to the environments for under the **Launch Property Name** you configured. For more information on Adobe Launch, see the [Getting Started Guide](https://docs.adobelaunch.com/getting-started).
 
-    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/launch-3.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/launch3.png)
 
 ## Enable the module
 
