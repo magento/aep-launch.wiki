@@ -26,8 +26,8 @@ The purchase of any Adobe Experience Platform solution provides access to Launch
 
 To integrate, complete the following steps:
 
-1.	[Generate keys](https://github.com/magento/aep-launch/wiki/Generate-keys.html) – Create a public/private key pair for the integration to leverage APIs.
-2.	[Create the Launch API integration](https://github.com/magento/aep-launch/wiki/Create-the-Launch-API-integration.html) – Create the integration in Adobe I/O and generate the JWT. Use this information to configure and connect with Magento.
-3.	[Configure the Adobe Experience Platform extension](https://github.com/magento/aep-launch/wiki/Configure-the-Adobe-Experience-Platform-extension.html) – In the Magento Admin, configure setting the API connection, provision your Launch Property, and finally enable the module.
+1.	[Generate keys](https://github.com/magento/aep-launch/wiki/Generate-keys) – Create a public/private key pair for the integration to leverage APIs.
+2.	[Create the Launch API integration](https://github.com/magento/aep-launch/wiki/Create-the-Launch-API-integration) – Create the integration in Adobe I/O and generate the JWT. Use this information to configure and connect with Magento.
+3.	[Configure the Adobe Experience Platform extension](https://github.com/magento/aep-launch/wiki/Configure-the-Adobe-Experience-Platform-extension) – In the Magento Admin, configure setting the API connection, provision your Launch Property, and finally enable the module.
 
 We recommend opening a text editor of your choice to easily copy and collect data for the generated keys, Adobe I/O, and Magento. This may help with the process.
