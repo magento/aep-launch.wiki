@@ -2,9 +2,7 @@ The Adobe Experience Platform Connector for Magento customers allows merchants t
 
 This documentation walks you through the necessary steps to deploy Adobe Analytics, Adobe Target, Launch, and an eCommerce data layer using the Adobe Experience Platform Connector on your Magento property.
 
-## Preparing for Integration
-
-### Prerequisites
+## Prerequisites
 
 Before you begin, please ensure you have met the following requirements:
 
@@ -16,7 +14,7 @@ Before you begin, please ensure you have met the following requirements:
 Required Admin Access: Only Experience Cloud Organization Administrators can create integrations in Adobe I/O for this purpose. This is different than being an Admin in a particular product, like Analytics. If you create an integration and you see the Launch product button grayed out, please confirm with your support team that you are and Administrator for your Experience Cloud Organization or contact the Administrator in your company.
 Membership Required: To contribute, you must become an Exchange community member. For more information see [Company Setup](https://developer.adobelaunch.com/extensions/submissions/company-setup/) and the [Exchange Partner Program](https://partners.adobe.com/exchangeprogram/experiencecloud/prereg.html).
 
-### Getting started
+## Getting started
 
 The purchase of any Adobe Experience Platform solution provides access to Launch. This access allows you to deploy Adobe Analytics or Adobe Target through the Adobe Experience Platform Magento Extension.
 
