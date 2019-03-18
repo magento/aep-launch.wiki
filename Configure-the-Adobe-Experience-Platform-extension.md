@@ -49,7 +49,7 @@ With the API integration configured, provision the Launch property. You must hav
 
     ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/launch1.png)
 
-2.	Click **Create Launch Property**. A series of action begin, displaying each step through the process of generating the property. This may take some time.
+2.	Click **Create Launch Property**. A series of actions begin, displaying each step through the process of generating the property. This may take some time.
 
 3.	When complete, a success message displays with additional information.
 
