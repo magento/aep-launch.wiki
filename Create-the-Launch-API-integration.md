@@ -46,7 +46,7 @@ Use a descriptive name. Over time, you may have multiple integrations.
 
 Click **Continue to integrations details** and continue to the next section.
 
-    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration-success.png)
+![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration-success.png)
 
 ## Collect data and configure JWT for Magento integration
 
