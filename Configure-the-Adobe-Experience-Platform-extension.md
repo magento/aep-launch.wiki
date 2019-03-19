@@ -73,4 +73,4 @@ With the configuration complete and Launch property provisioned, you can enable 
 
 4.	Click **Save Config**.
 
-5.      Refresh Magento cache. This can be done via Magento Admin (**System** > **Cache Management**) or [CLI Commands](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-cache.html).
+5.	Refresh Magento cache. This can be done via Magento Admin (**System** > **Cache Management**) or [CLI Commands](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-cache.html).
