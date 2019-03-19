@@ -5,4 +5,4 @@ Here is our [ZenHub board](https://app.zenhub.com/workspace/o/magento/axp-connec
 Adobe Experience Cloud offers products that help merchants become more successful. Among these products are Adobe Analytics and Adobe Target which give merchants deep customer insights and the ability to deliver personalized experiences at scale. This project is meant to simplify the implementation of Adobe Experience Cloud products down to a few clicks so merchants have better access to this tools.
 
 ## Join the Project and Connect
-To join the project, attend a regular meeting or join [#aep-launch](https://magentocommeng.slack.com/messages/CD4EGUYEB) Slack channelon the Magento EngCom Slack workspace: [self signup](https://tinyurl.com/engcom-signup)).
+To join the project, attend a regular meeting or join [#aep-launch](https://magentocommeng.slack.com/messages/CD4EGUYEB) Slack channel on the Magento EngCom Slack workspace: [self signup](https://tinyurl.com/engcom-signup)).
