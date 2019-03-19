@@ -1,9 +1,9 @@
 ## Goal
 Keeping extension modules in a repository with the whole Magento project creates additional challenges to support and maintain the codebase. It has to be continuously synchronized with the Magento core and all of the commits must be monitored, to make sure that none of the core components are affected at any time.
 
-To combat these kind of issues, the new approach has been developed and documented in the Architecture repository [[link]](https://github.com/magento/architecture/blob/master/design-documents/mde-project-structure.md). Described technique allows to keep extension code separately, in a form of Composer metapackage containing a set of modules. This allows for simple installation and development in a local environment both for Git-based and Composer-based Magento deployments.
+To combat these kind of issues, the new approach has been developed and documented in the Architecture repository [[link]](https://github.com/magento/architecture/blob/master/design-documents/mde-project-structure.md). The described technique allows to keep extension code separately, in a form of Composer metapackage containing a set of modules. This allows for simple installation and development in a local environment both for Git-based and Composer-based Magento deployments.
 
-⚠️ Document describes set-up only for development purposes.
+⚠️ This document describes set-up only for development purposes.
 
 ## Setting Up Modules
 1.  📙 [Magento git repository](https://github.com/magento/magento2) is cloned and `2.3-develop` branch is checked out. Checking out any `2.3` release tags should work fine as well.
@@ -18,30 +18,30 @@ To combat these kind of issues, the new approach has been developed and document
     mkdir ext
     ```
 
-3.  ⬇️ [`aep-launch`](git@github.com:magento/aep-launch.git) repository is git cloned into the appropriate directory inside `ext`:
+3.  ⬇️ Git clone the [`aep-launch`](git@github.com:magento/aep-launch.git) repository into the appropriate directory inside `ext`:
 
     ```bash
     git clone git@github.com:magento/aep-launch.git ext/adobe/aep-launch
     ```
 
-3.  🔧Composer settings for the project are updated to allow a better development workflow:
+3.  🔧Update Composer settings for the project to allow a better development workflow:
     * `minimum-stability` for packages is updated to `dev` value. This allows to install development modules:
 
             composer config minimum-stability dev
-    * Local package sources are configured, to let Composer know where to find the modules. Following command will configure the extension code, inside `ext` directory, to be treated as a package and symlinked to the `vendor` directory:
+    * Local package sources are configured, to let Composer know where to find the modules. The following command will configure the extension code, inside `ext` directory, to be treated as a package and symlinked to the `vendor` directory:
 
             composer config ext path "./ext/*/*/*"
 
-5.  🎉Finally, `aep-launch` metapackage is installed:
+5.  🎉Finally, install the `aep-launch` metapackage:
 
     ```bash
     composer require adobe/aep-launch
     ```
 
-✅ At this point, all of the `aep-launch` modules are symlinked to `vendor` directory, which allows both: running Magento installation with additional modules and development using the git workflow.
+✅ At this point, all of the `aep-launch` modules are symlinked to `vendor` directory, which allows both running Magento installation with additional modules and development using the git workflow.
 
 ## Setting up Git workflow
-In order to improve Developer Experience when working with this repository structure a few additional items may be configured:
+In order to improve Developer Experience when working with this repository structure, a few additional items may be configured:
 
 1. Exclude `ext` directories from root directory Git:
 
@@ -49,7 +49,7 @@ In order to improve Developer Experience when working with this repository struc
     echo ext >> ./.git/info/exclude
     ```
 
-2. Skip root directory `composer.*` files to avoid commiting them by mistake:
+2. Skip root directory `composer.*` files to avoid committing them by mistake:
 
     ```shell
     git update-index --skip-worktree composer.json
