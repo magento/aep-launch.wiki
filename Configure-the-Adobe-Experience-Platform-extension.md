@@ -63,7 +63,7 @@ To view your environments and complete additional steps, click the link in the s
 
 With the configuration complete and Launch property provisioned, you can enable the module.
 
-1.	Click the **Module Configuration **tab.
+1.	Click the **Module Configuration** tab.
 
 2.	For **Module Enabled**, select “Yes”.
 
