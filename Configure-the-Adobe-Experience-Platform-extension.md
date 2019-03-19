@@ -72,3 +72,5 @@ With the configuration complete and Launch property provisioned, you can enable 
 3.	For **Launch Script URL**, enter the embed code `<script>` tag Launch provides that goes onto your site. When you create an environment and attach an adapter, the environment provides this `<script>` tag for you to put on your pages.
 
 4.	Click **Save Config**.
+
+5.      Refresh Magento cache. This can be done via Magento Admin (**System** > **Cache Management**) or [CLI Commands](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-cache.html).
