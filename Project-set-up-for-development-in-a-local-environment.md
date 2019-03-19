@@ -5,26 +5,63 @@ To combat these kind of issues, the new approach has been developed and document
 
 ⚠️ Document describes set-up only for development purposes.
 
-## Composer based installation flow
-1. Magento project is created with composer. [[Guide]](https://devdocs.magento.com/guides/v2.3/release-notes/2.3.0-install.html)
+## Setting Up Modules
+1.  📙 [Magento git repository](https://github.com/magento/magento2) is cloned and `2.3-develop` branch is checked out. Checking out any `2.3` release tags should work fine as well.
 
-## Git based installation flow
-1. [Magento git repository](https://github.com/magento/magento2) is cloned and `2.3-develop` branch is checked out.
+    ```bash
+    git clone git@github.com:magento/magento2.git .
+    ```
 
-## Installing aep-launch on top
-2. [`aep-launch`](git@github.com:magento/aep-launch.git) repository is git cloned into the root of the installation.
-3. Composer setting for the project are updated to allow a better development workflow:
-    * `minimum-stability` for packages is updated to `dev` value. This allows to install unfinished modules:
+2.  🆕 Create `ext` directory in the root directory of Magento:
+
+    ```bash
+    mkdir ext
+    ```
+
+3.  ⬇️ [`aep-launch`](git@github.com:magento/aep-launch.git) repository is git cloned into the appropriate directory inside `ext`:
+
+    ```bash
+    git clone git@github.com:magento/aep-launch.git ext/adobe/aep-launch
+    ```
+
+3.  🔧Composer settings for the project are updated to allow a better development workflow:
+    * `minimum-stability` for packages is updated to `dev` value. This allows to install development modules:
 
             composer config minimum-stability dev
-    * Local package sources are configured, to let Composer know where to find the modules. Following two commands will configure the code, cloned with git in step 2, to be treated as a package and symlinked to the `vendor` directory:
+    * Local package sources are configured, to let Composer know where to find the modules. Following command will configure the extension code, inside `ext` directory, to be treated as a package and symlinked to the `vendor` directory:
 
-            composer config repositories.meta path "./*"
-            composer config repositories.modules path "./*/*"
-    * `aep-launch` package is installed as a set of Magento modules:
+            composer config ext path "./ext/*/*/*"
 
-            composer require adobe/aep-launch
+5.  🎉Finally, `aep-launch` metapackage is installed:
+
+    ```bash
+    composer require adobe/aep-launch
+    ```
 
 ✅ At this point, all of the `aep-launch` modules are symlinked to `vendor` directory, which allows both: running Magento installation with additional modules and development using the git workflow.
 
+## Setting up Git workflow
+In order to improve Developer Experience when working with this repository structure a few additional items may be configured:
+
+1. Exclude `ext` directories from root directory Git:
+
+    ```bash
+    echo ext >> ./.git/info/exclude
+    ```
+
+2. Skip root directory `composer.*` files to avoid commiting them by mistake:
+
+    ```shell
+    git update-index --skip-worktree composer.json
+    git update-index --skip-worktree composer.lock
+    ```
+
+    This operation is reversible, if needed:
+
+   ```shell
+   git update-index --no-skip-worktree composer.json
+   git update-index --no-skip-worktree composer.lock
+   ```
+
+## Adobe Experience Platform configuration
 After installing, you need to create an integration and configure the Adobe Experience Platform extension. See the [Setting up the Adobe Experience Platform Magento Extension](https://github.com/magento/aep-launch/wiki/Prepare-for-integration.html) guide.
