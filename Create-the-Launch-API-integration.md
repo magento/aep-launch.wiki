@@ -11,7 +11,7 @@ Integrating with Launch API provides API access to the Adobe Experience Platform
 
 3.	From the drop-down menu, select your organization to add the integration and verify your role as System Administrator. This role is required to continue.
 
-    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/io-user.png)
+    ![Select User](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/io-user.png)
 
 4.	Click **New Integration**.
 
@@ -21,24 +21,24 @@ Integrating with Launch API provides API access to the Adobe Experience Platform
 
 6.	Select the **Experience Platform Launch API service**, then click **Continue**.
 
-    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration2.png)
+    ![Launch Services](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration2.png)
 
 7.	For the new integration, enter a **Name** and **Description**.
 Use a descriptive name. Over time, you may have multiple integrations.
 
-    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration3.png)
+    ![Enter Name and Description](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration3.png)
 
 8.	In the **Public keys certificate**s, drag and drop or click **Select a File** to add the public `.crt` file. For this example, you add the `reactor_public.crt` file. The file is displayed in a list.
 
-    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration4.png)
+    ![Add Keys](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration4.png)
 
 9.	Select **Admin** as the role.
 
-    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration5.png)
+    ![Select Role](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration5.png)
 
 10.	Select the proper **Product Profile**.
 
-    ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration6.png)
+    ![Select Profile](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration6.png)
 
 11.	Click **Create Integration**.
 
@@ -46,7 +46,7 @@ Use a descriptive name. Over time, you may have multiple integrations.
 
 Click **Continue to integrations details** and continue to the next section.
 
-![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration-success.png)
+![Integration Success](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration-success.png)
 
 ## Add Adobe services
 
@@ -60,9 +60,9 @@ To add your Adobe Analytics or Adobe Target to your Integration:
 
 4. Click **Add Service**. Repeat as needed.
 
-    ![Adobe Analytics](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/add-analytics.png)
+    ![Add Adobe Analytics](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/add-analytics.png)
 
-    ![Adobe Target](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/add-target.png)
+    ![Add Adobe Target](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/add-target.png)
 
 Added services display at the top of the Services tab.
 
