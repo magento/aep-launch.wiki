@@ -1,4 +1,4 @@
-For the following steps, you need the information copied from Collect data and configure JWT. Complete the configuration in your Magento Admin using an administrator account.
+For the following steps, you need the information copied from [Collect data and configure JWT](https://github.com/magento/aep-launch/wiki/Create-the-Launch-API-integration#collect-data-and-configure-jwt-for-magento-integration). Complete the configuration in your Magento Admin using an administrator account.
 
 Before enabling the module, configure the extension and launch provisioning. Then you can enable the integration between Adobe and Magento services.
 

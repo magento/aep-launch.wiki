@@ -5,7 +5,7 @@ Integrating with Launch API provides API access to the Adobe Experience Platform
 
 ## Create the Integration
 
-1.	Log into your account at Adobe I/O Console.
+1.	Log into your account at [Adobe I/O Console](https://console.adobe.io/).
 
 2.	From the Adobe Developer Console, click **View Integrations**.
 
@@ -48,9 +48,33 @@ Click **Continue to integrations details** and continue to the next section.
 
 ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration-success.png)
 
+## Add Adobe services
+
+To add your Adobe Analytics or Adobe Target to your Integration:
+
+1. Click the **Services** tab.
+
+2. Locate the Experience Cloud section and select **Adobe Analytics** or **Adobe Target**.
+
+3. Select one or more profiles to give that group access to the service's features.
+
+4. Click **Add Service**. Repeat as needed.
+
+    ![Adobe Analytics](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/add-analytics.png)
+
+    ![Adobe Target](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/add-target.png)
+
+Added services display at the top of the Services tab.
+
+![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/add-services.png)
+
+To edit profiles or remove a service, hover over and select options.
+
+![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/edit-services.png)
+
 ## Collect data and configure JWT for Magento integration
 
-After creating the integration, you need to collect information and configure a JWT through the Integration details page. Keep these pages open to copy information for the Magento configuration, or use a test editor to copy and paste all information.
+Next, you need to collect information and configure a JWT through the Integration details page. Keep these pages open to copy information for the Magento configuration, or use a test editor to copy and paste all information.
 
 These instructions use the private key created previously. This token is required for configuring the Adobe Experience Platform Connector.
 
@@ -83,3 +107,5 @@ These instructions use the private key created previously. This token is require
     **Important**: Do not close the page or click on another tab. We recommend keeping this page open or copy and pasting the content to a text editor to use when you create the Launch property.
 
     ![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/integration8.png)
+
+![](https://raw.githubusercontent.com/wiki/magento/aep-launch/images/info.png) Continue to the next section: [Configure the Adobe Experience Platform extension](https://github.com/magento/aep-launch/wiki/Configure-the-Adobe-Experience-Platform-extension)
