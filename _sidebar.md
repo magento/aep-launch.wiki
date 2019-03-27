@@ -8,7 +8,7 @@
 * [Create the Launch API integration](https://github.com/magento/aep-launch/wiki/Create-the-Launch-API-integration)
 * [Configure the Adobe Experience Platform extension](https://github.com/magento/aep-launch/wiki/Configure-the-Adobe-Experience-Platform-extension)
 * [Review Launch reporting](https://github.com/magento/aep-launch/wiki/Review-Launch-reporting)
-* [AEP Launch API Reference](https://github.com/magento/aep-launch/wiki/APE-Launch-API)
+* [AEP Launch API Reference](https://github.com/magento/aep-launch/wiki/AEP-Launch-API)
 ***
 ### Adobe Links
 * [Developer @ AEP Launch](https://developer.adobelaunch.com/)
