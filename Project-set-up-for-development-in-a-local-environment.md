@@ -30,7 +30,7 @@ To combat these kind of issues, the new approach has been developed and document
             composer config minimum-stability dev
     * Local package sources are configured, to let Composer know where to find the modules. The following command will configure the extension code, inside `ext` directory, to be treated as a package and symlinked to the `vendor` directory:
 
-            composer config ext path "./ext/*/*/*"
+            composer config repositories.ext path "./ext/*/*/*"
 
 5.  🎉Finally, install the `aep-launch` metapackage:
 
