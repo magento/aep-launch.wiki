@@ -11,7 +11,7 @@ Before you begin, please ensure you have met the following requirements:
 * Access to either Adobe Analytics or Adobe Target
 * Magento version 2.3 or later installed
 
-Membership Required: The free way to gain access to Launch, become an Exchange community member. 
+Membership Required: to gain access to Launch, you can become an Exchange community member. 
 * For more information see [Company Setup](https://developer.adobelaunch.com/extensions/submissions/company-setup/)
 * Click this link to register for the [Exchange Partner Program](https://partners.adobe.com/exchangeprogram/experiencecloud/prereg.html).
 
