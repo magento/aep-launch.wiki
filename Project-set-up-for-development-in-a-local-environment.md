@@ -64,4 +64,4 @@ In order to improve Developer Experience when working with this repository struc
    ```
 
 ## Adobe Experience Platform configuration
-After installing, you need to create an integration and configure the Adobe Experience Platform extension. See the [Setting up the Adobe Experience Platform Magento Extension](https://github.com/magento/aep-launch/wiki/Prepare-for-integration.html) guide.
+After installing, you need to create an integration and configure the Adobe Experience Platform extension. See the [Setting up the Adobe Experience Platform Magento Extension](https://github.com/magento/aep-launch/wiki/Prepare-for-integration) guide.
